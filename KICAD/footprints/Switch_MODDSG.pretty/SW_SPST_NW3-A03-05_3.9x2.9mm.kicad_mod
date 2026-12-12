@@ -1,0 +1,145 @@
+(footprint "SW_SPST_NW3-A03-05_3.9x2.9mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -2.6 0)
+		(layer "F.SilkS")
+		(uuid "5e0d8bff-80a0-42ea-bc23-8e4c89b3cef9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SW_SPST_NW3-A03-05_3.9x2.9mm"
+		(at 0 2.6 0)
+		(layer "F.Fab")
+		(uuid "2733263f-2db2-4fa7-bc7f-f29140ea5d50")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.devicemart.co.kr/goods/view?no=1322066"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f8078519-b6c3-4f6a-b197-3f137ae37df6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "NW3-A03-05 micro tactile switch SPST, 3.9x2.9mm body, H2.0mm, SMD, 2 pads + 2 locating pegs"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "feaea65a-d113-4cad-bf9e-a59b67ab7386")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.4 -1.56)
+		(end 1.4 -1.56)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "352456e6-e5c2-4aac-9cae-da203f8a3aa0")
+	)
+	(fp_line
+		(start -1.4 1.56)
+		(end 1.4 1.56)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fb1b89cb-1704-46ec-9e6b-d14abbe46ca5")
+	)
+	(fp_rect
+		(start -3 -1.75)
+		(end 3 1.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "d928b708-8fec-4eda-860f-144adc044472")
+	)
+	(fp_rect
+		(start -1.95 -1.45)
+		(end 1.95 1.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "a0543612-4d2d-4f51-8aef-0426685fc977")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 0.9 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "8ea2a230-8340-4859-a6e3-89a58e474909")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "93304dcc-6971-4ed1-afba-3ddda7f53834")
+		(effects
+			(font
+				(size 0.4 0.4)
+				(thickness 0.06)
+			)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at 0 -0.9)
+		(size 0.6 0.6)
+		(drill 0.6)
+		(layers "*.Cu" "*.Mask")
+		(uuid "82d28e2e-3c3b-4bcf-935a-2547e9887e3e")
+	)
+	(pad "" np_thru_hole circle
+		(at 0 0.9)
+		(size 0.6 0.6)
+		(drill 0.6)
+		(layers "*.Cu" "*.Mask")
+		(uuid "1f96a854-3a90-419f-b619-c6715e3fb2e6")
+	)
+	(pad "1" smd rect
+		(at -2.225 0)
+		(size 1.05 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "89723d54-d628-4c7c-8d2b-dad6561f6417")
+	)
+	(pad "2" smd rect
+		(at 2.225 0)
+		(size 1.05 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "d08b0a97-a9c2-4dab-a797-a385fcbd09c4")
+	)
+	(embedded_fonts no)
+)

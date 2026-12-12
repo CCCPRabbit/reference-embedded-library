@@ -1,7 +1,7 @@
 (kicad_sch
-	(version 20250114)
+	(version 20260306)
 	(generator "eeschema")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(uuid "12b89275-ba96-4742-9209-cca9e7e75e0f")
 	(paper "A4")
 	(title_block
@@ -23,11 +23,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "4f1912ba-409c-41b5-b6a0-01be849f80c8")
 		(property "Sheetname" "Connector"
 			(at 127 65.3284 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -37,6 +39,8 @@
 		)
 		(property "Sheetfile" "Connector.kicad_sch"
 			(at 127 71.7046 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -65,11 +69,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "5d274005-2b7b-4dfc-a2aa-fc2e1b43e1a1")
 		(property "Sheetname" "Regulator"
 			(at 127 126.2884 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -79,6 +85,8 @@
 		)
 		(property "Sheetfile" "Regulator.kicad_sch"
 			(at 127 132.6646 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -107,11 +115,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "7b57c28a-cffe-40a5-813b-c9a1e9a48f68")
 		(property "Sheetname" "Sensor"
 			(at 127 116.1284 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -121,6 +131,8 @@
 		)
 		(property "Sheetfile" "Sensor.kicad_sch"
 			(at 127 122.5046 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -149,11 +161,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "b436a23f-c2e9-4517-8963-7e14d1469b8f")
 		(property "Sheetname" "Interface"
 			(at 127 85.6484 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -163,6 +177,8 @@
 		)
 		(property "Sheetfile" "Interface.kicad_sch"
 			(at 127 92.0246 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -191,11 +207,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "cacd9ef4-0cf0-49d4-90d1-1af83d581471")
 		(property "Sheetname" "Battery_Management"
 			(at 127 55.1684 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -205,6 +223,8 @@
 		)
 		(property "Sheetfile" "Battery_Management.kicad_sch"
 			(at 127 61.5446 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -233,11 +253,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "cca32103-9706-4607-bb68-80bc1f3a4fee")
 		(property "Sheetname" "Amplifier_Audio"
 			(at 127 45.0084 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -247,6 +269,8 @@
 		)
 		(property "Sheetfile" "Amplifier_Audio.kicad_sch"
 			(at 127 51.3846 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -275,11 +299,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "d9b72ee3-6809-414c-b10c-0709963f3972")
 		(property "Sheetname" "RF"
 			(at 127 105.9684 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -289,6 +315,8 @@
 		)
 		(property "Sheetfile" "RF.kicad_sch"
 			(at 127 112.3446 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -317,11 +345,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "e19414c2-b9c8-48fb-913d-fdfee3560ed7")
 		(property "Sheetname" "Driver"
 			(at 127 75.4884 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -331,6 +361,8 @@
 		)
 		(property "Sheetfile" "Driver.kicad_sch"
 			(at 127 81.8646 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -359,11 +391,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "e90670f6-7460-438a-9b42-96885c084fa7")
 		(property "Sheetname" "MCU"
 			(at 127 95.8084 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -373,6 +407,8 @@
 		)
 		(property "Sheetfile" "MCU.kicad_sch"
 			(at 127 102.1846 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -384,6 +420,52 @@
 			(project "Modular_Doseogwan"
 				(path "/12b89275-ba96-4742-9209-cca9e7e75e0f"
 					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 127 137.16)
+		(size 12.7 5.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e95e1038-f567-45f0-a302-1e88a32fab01")
+		(property "Sheetname" "Analog_ADC"
+			(at 127 136.4484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Analog_ADC.kicad_sch"
+			(at 127 142.7646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Modular_Doseogwan"
+				(path "/12b89275-ba96-4742-9209-cca9e7e75e0f"
+					(page "47")
 				)
 			)
 		)

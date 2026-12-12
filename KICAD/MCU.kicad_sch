@@ -1,17 +1,17 @@
 (kicad_sch
-	(version 20250114)
+	(version 20260306)
 	(generator "eeschema")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(uuid "db6edf80-4aa5-4380-bfcd-50d78a70ffad")
 	(paper "A4")
 	(title_block
-		(title "ATmega328P-P")
+		(title "MCU")
 		(date "2026-02-20")
-		(rev "0.1")
+		(rev "1.0")
 	)
 	(lib_symbols)
 	(sheet
-		(at 15.24 25.4)
+		(at 119.38 104.14)
 		(size 12.7 5.08)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -23,11 +23,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "6116ed5f-4181-47c3-8e7f-1b6624976eb7")
 		(property "Sheetname" "ATmega328P-A"
-			(at 15.24 24.6884 0)
+			(at 119.38 103.4284 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -36,7 +38,9 @@
 			)
 		)
 		(property "Sheetfile" "ATmega328P-A.kicad_sch"
-			(at 15.24 31.0646 0)
+			(at 119.38 109.8046 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -57,13 +61,13 @@
 			)
 			(project "Modular_Doseogwan"
 				(path "/12b89275-ba96-4742-9209-cca9e7e75e0f/e90670f6-7460-438a-9b42-96885c084fa7"
-					(page "21")
+					(page "24")
 				)
 			)
 		)
 	)
 	(sheet
-		(at 15.24 15.24)
+		(at 149.86 93.98)
 		(size 12.7 5.08)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -75,11 +79,59 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
+		)
+		(uuid "7e088ca5-f318-48f1-b48b-2d21aa42ab87")
+		(property "Sheetname" "RP2040"
+			(at 149.86 93.2684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "RP2040.kicad_sch"
+			(at 149.86 99.6446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Modular_Doseogwan"
+				(path "/12b89275-ba96-4742-9209-cca9e7e75e0f/e90670f6-7460-438a-9b42-96885c084fa7"
+					(page "26")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 119.38 93.98)
+		(size 12.7 5.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
 		)
 		(uuid "bf24e096-8453-47e5-a047-4b9ce24206ce")
 		(property "Sheetname" "ATmega328P-P"
-			(at 15.24 14.5284 0)
+			(at 119.38 93.2684 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -88,7 +140,9 @@
 			)
 		)
 		(property "Sheetfile" "ATmega328P-P.kicad_sch"
-			(at 15.24 20.9046 0)
+			(at 119.38 99.6446 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -109,7 +163,99 @@
 			)
 			(project "Modular_Doseogwan"
 				(path "/12b89275-ba96-4742-9209-cca9e7e75e0f/e90670f6-7460-438a-9b42-96885c084fa7"
-					(page "22")
+					(page "25")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 149.86 104.14)
+		(size 12.7 5.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c21db316-b3a3-4d39-98ca-67d6372c5277")
+		(property "Sheetname" "RP2354A"
+			(at 149.86 103.4284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "RP2354A.kicad_sch"
+			(at 149.86 109.8046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Modular_Doseogwan"
+				(path "/12b89275-ba96-4742-9209-cca9e7e75e0f/e90670f6-7460-438a-9b42-96885c084fa7"
+					(page "27")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 172.72 93.98)
+		(size 12.7 5.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "ff93d315-d82b-47cb-825e-1cbed82f6741")
+		(property "Sheetname" "STM32F103C8"
+			(at 172.72 93.2684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "STM32F103C8.kicad_sch"
+			(at 172.72 99.6446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Modular_Doseogwan"
+				(path "/12b89275-ba96-4742-9209-cca9e7e75e0f/e90670f6-7460-438a-9b42-96885c084fa7"
+					(page "28")
 				)
 			)
 		)

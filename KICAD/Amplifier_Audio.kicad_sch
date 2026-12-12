@@ -1,7 +1,7 @@
 (kicad_sch
-	(version 20250114)
+	(version 20260306)
 	(generator "eeschema")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(uuid "46641036-ce26-4587-a492-6a0a9344bcae")
 	(paper "A4")
 	(title_block
@@ -10,6 +10,158 @@
 		(rev "1.0")
 	)
 	(lib_symbols)
+	(sheet
+		(at 91.44 114.3)
+		(size 15.24 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "2c84af34-6c66-46db-a0b1-ea7902d1404c")
+		(property "Sheetname" "PCM5102A"
+			(at 91.44 113.5884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "PCM5102A.kicad_sch"
+			(at 91.44 127.5246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "LRCK" input
+			(at 91.44 116.84 180)
+			(uuid "4ccb76ae-0664-4200-8dac-169f76e297f5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DIN" input
+			(at 91.44 119.38 180)
+			(uuid "705fc451-fd7f-4424-a713-061a98cc8841")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BCK" input
+			(at 91.44 121.92 180)
+			(uuid "be159089-a66c-41fd-81b3-964b9f3494db")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "XSMT" input
+			(at 91.44 124.46 180)
+			(uuid "2c9ed2ab-3901-44e5-853b-5e62ba6f800b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "OUT_L" output
+			(at 106.68 116.84 0)
+			(uuid "0fa3a45f-9ba9-4e78-a860-9aa7779f9fc0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "OUT_R" output
+			(at 106.68 119.38 0)
+			(uuid "853f5526-13ef-4d4a-a6d0-4a8cb96d2913")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Modular_Doseogwan"
+				(path "/12b89275-ba96-4742-9209-cca9e7e75e0f/cca32103-9706-4607-bb68-80bc1f3a4fee"
+					(page "46")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 152.4 86.36)
+		(size 12.7 5.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "3b2cc6f0-3688-4389-8a4c-88cba0de0947")
+		(property "Sheetname" "LM386"
+			(at 152.4 85.6484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "LM386.kicad_sch"
+			(at 152.4 92.0246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Modular_Doseogwan"
+				(path "/12b89275-ba96-4742-9209-cca9e7e75e0f/cca32103-9706-4607-bb68-80bc1f3a4fee"
+					(page "44")
+				)
+			)
+		)
+	)
 	(sheet
 		(at 91.44 86.36)
 		(size 15.24 10.16)
@@ -23,11 +175,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "60b71d55-541c-4483-93eb-45acc2d2f13c")
 		(property "Sheetname" "PAM8302"
 			(at 91.44 85.6484 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -37,6 +191,8 @@
 		)
 		(property "Sheetfile" "PAM8302.kicad_sch"
 			(at 91.44 97.1046 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)

@@ -1,0 +1,139 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "e95e1038-f567-45f0-a302-1e88a32fab01")
+	(paper "A4")
+	(title_block
+		(title "Analog ADC")
+		(date "2026-12-05")
+		(rev "1.0")
+	)
+	(lib_symbols)
+	(sheet
+		(at 127 86.36)
+		(size 17.78 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "cdf537a2-d8dc-4eca-a689-524e3961b4dd")
+		(property "Sheetname" "MCP3204"
+			(at 127 85.6484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCP3204.kicad_sch"
+			(at 127 99.5846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "CH0" input
+			(at 127 88.9 180)
+			(uuid "d010cdbb-7889-481b-a163-b6d6d485e6b2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CH1" input
+			(at 127 91.44 180)
+			(uuid "45074177-e83d-48a1-95bd-3f20b9b46de9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CH2" input
+			(at 127 93.98 180)
+			(uuid "618f9cb4-e19b-4969-af8d-87e3ca745771")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CH3" input
+			(at 127 96.52 180)
+			(uuid "a427888b-16e1-4b3c-946b-e7e649cbe5c4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CLK" input
+			(at 144.78 88.9 0)
+			(uuid "2d3c73e2-5b24-4cd9-af59-05f2c7987237")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DOUT" output
+			(at 144.78 91.44 0)
+			(uuid "3e614826-15e2-47f9-80f0-88828f3301d8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DIN" input
+			(at 144.78 93.98 0)
+			(uuid "dda76fe2-8126-422c-8085-b2531dce3bf6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{CS}" input
+			(at 144.78 96.52 0)
+			(uuid "fcc78148-65b4-43d9-b736-90bba3ec1845")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Modular_Doseogwan"
+				(path "/12b89275-ba96-4742-9209-cca9e7e75e0f/e95e1038-f567-45f0-a302-1e88a32fab01"
+					(page "48")
+				)
+			)
+		)
+	)
+)

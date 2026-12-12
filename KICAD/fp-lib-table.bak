@@ -1,0 +1,8 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Switch_MODDSG") (type "KiCad") (uri "${KIPRJMOD}/footprints/Switch_MODDSG.pretty") (options "") (descr ""))
+	(lib (name "Connector_MODDSG") (type "KiCad") (uri "${KIPRJMOD}/footprints/Connector_MODDSG.pretty") (options "") (descr ""))
+	(lib (name "Display_MODDSG") (type "KiCad") (uri "${KIPRJMOD}/footprints/Display_MODDSG.pretty") (options "") (descr ""))
+	(lib (name "Potentiometer_THT_MODDSG") (type "KiCad") (uri "${KIPRJMOD}/footprints/Potentiometer_THT_MODDSG.pretty") (options "") (descr ""))
+	(lib (name "Switch_MODDSG") (type "KiCad") (uri "${KIPRJMOD}/footprints/Switch_MODDSG.pretty") (options "") (descr ""))
+)

@@ -1,12 +1,344 @@
 (kicad_sch
-	(version 20250114)
+	(version 20260306)
 	(generator "eeschema")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(uuid "cede03d3-d449-4d78-a624-c9af150034d6")
 	(paper "A4")
 	(lib_symbols)
 	(sheet
-		(at 99.06 53.34)
+		(at 116.84 101.6)
+		(size 15.24 17.78)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "5d27f80a-c328-40d7-b46b-a85bf48b79cf")
+		(property "Sheetname" "A3916"
+			(at 116.84 100.8884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "A3916.kicad_sch"
+			(at 116.84 119.9646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "FAULTn" output
+			(at 116.84 104.14 180)
+			(uuid "b3610a95-3cd0-4d62-a7f3-af1349bb2ea4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IN1" input
+			(at 116.84 106.68 180)
+			(uuid "19cd5a07-ff9e-4723-956c-ecdd248ce024")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IN2" input
+			(at 116.84 109.22 180)
+			(uuid "6e6823b4-d1d2-4306-9420-e640d85a21fe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IN3" input
+			(at 116.84 111.76 180)
+			(uuid "e3e2d135-fafc-4704-bbc3-b705baff0f7e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IN4" input
+			(at 116.84 114.3 180)
+			(uuid "95c911a1-715c-41ff-b186-d95ce52f14e4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "OUT1A" output
+			(at 132.08 106.68 0)
+			(uuid "1bd1d9bb-26db-4ecf-8c1d-4c18849af2c0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "OUT1B" output
+			(at 132.08 109.22 0)
+			(uuid "949548f7-67c7-405e-9cd9-a1fd852930a4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "OUT2A" output
+			(at 132.08 111.76 0)
+			(uuid "a6a7a626-64a0-4c68-bf71-218608363353")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "OUT2B" output
+			(at 132.08 114.3 0)
+			(uuid "c5ebd915-8633-47c6-bdfd-4d54631625fa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SLEEPn" input
+			(at 116.84 116.84 180)
+			(uuid "614c6521-becf-4669-9d6f-a8b7b8810222")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Modular_Doseogwan"
+				(path "/12b89275-ba96-4742-9209-cca9e7e75e0f/e19414c2-b9c8-48fb-913d-fdfee3560ed7"
+					(page "14")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 160.02 101.6)
+		(size 17.78 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a1b0d7d1-a399-4423-a435-dc2b8122ded0")
+		(property "Sheetname" "TC78S600"
+			(at 160.02 100.8884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "TC78S600.kicad_sch"
+			(at 160.02 130.1246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "AO1" output
+			(at 177.8 104.14 0)
+			(uuid "af614fce-e5e3-4372-977f-b9f203061e60")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "AO2" output
+			(at 177.8 106.68 0)
+			(uuid "e5134003-4c5b-458a-b96b-bfff79d266d6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BO1" output
+			(at 177.8 109.22 0)
+			(uuid "d6e2f06f-04ec-465a-925a-fdbdd49ad1ff")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BO2" output
+			(at 177.8 111.76 0)
+			(uuid "77fa510f-903a-4e28-b0e4-3f6d007cacd8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CK" input
+			(at 160.02 104.14 180)
+			(uuid "be511feb-9e10-4492-9b57-c39134d7741f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CW{slash}CCW" input
+			(at 160.02 106.68 180)
+			(uuid "048da296-f8dc-4111-99eb-841f7a95c143")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ENABLE" input
+			(at 160.02 109.22 180)
+			(uuid "11235a8d-0da2-4034-acb2-1c2d897c11d9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "M1" input
+			(at 160.02 111.76 180)
+			(uuid "fe8f8a86-4136-466b-b860-90813a37bd4b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "M2" input
+			(at 160.02 114.3 180)
+			(uuid "fccd8d07-301e-4622-933b-250b98485f53")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MO" output
+			(at 160.02 116.84 180)
+			(uuid "14d350ec-04a1-4e13-924c-4aaef6598c8b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RESET" input
+			(at 160.02 119.38 180)
+			(uuid "9f55d1a8-21d8-44b5-b2d2-68344ca71a52")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "STBY" input
+			(at 160.02 121.92 180)
+			(uuid "6b32ef54-d010-4a75-b851-0d29b7406e45")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "TQ" input
+			(at 160.02 124.46 180)
+			(uuid "dcd67a5d-05d4-47aa-a77f-4662cefe8f89")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VREF" input
+			(at 160.02 127 180)
+			(uuid "253aa1e5-e629-49c1-aee3-e6dda6e3bf99")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Modular_Doseogwan"
+				(path "/12b89275-ba96-4742-9209-cca9e7e75e0f/e19414c2-b9c8-48fb-913d-fdfee3560ed7"
+					(page "17")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 116.84 66.04)
 		(size 15.24 27.94)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -18,11 +350,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "a99693e6-75d3-4a06-b594-ea6e8667efcc")
 		(property "Sheetname" "L298N"
-			(at 99.06 52.6284 0)
+			(at 116.84 65.3284 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -31,7 +365,9 @@
 			)
 		)
 		(property "Sheetfile" "L298N.kicad_sch"
-			(at 99.06 81.8646 0)
+			(at 116.84 94.5646 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40,7 +376,7 @@
 			)
 		)
 		(pin "EnA" input
-			(at 99.06 60.96 180)
+			(at 116.84 73.66 180)
 			(uuid "879d2f8f-7b82-483d-b4b7-7ec20e41307a")
 			(effects
 				(font
@@ -50,7 +386,7 @@
 			)
 		)
 		(pin "EnB" input
-			(at 99.06 71.12 180)
+			(at 116.84 83.82 180)
 			(uuid "50faea1f-4d59-4e57-a3e5-9fe140057811")
 			(effects
 				(font
@@ -60,7 +396,7 @@
 			)
 		)
 		(pin "IN1" input
-			(at 99.06 55.88 180)
+			(at 116.84 68.58 180)
 			(uuid "bbf5d13c-9c3b-4eec-8334-532b3c64fe66")
 			(effects
 				(font
@@ -70,7 +406,7 @@
 			)
 		)
 		(pin "IN2" input
-			(at 99.06 58.42 180)
+			(at 116.84 71.12 180)
 			(uuid "b67b1311-eea1-4a8e-8624-347a03a5c999")
 			(effects
 				(font
@@ -80,7 +416,7 @@
 			)
 		)
 		(pin "IN3" input
-			(at 99.06 66.04 180)
+			(at 116.84 78.74 180)
 			(uuid "f7849e99-a5c0-40b3-a551-e1af3bfddcb1")
 			(effects
 				(font
@@ -90,7 +426,7 @@
 			)
 		)
 		(pin "IN4" input
-			(at 99.06 68.58 180)
+			(at 116.84 81.28 180)
 			(uuid "3223dbc4-4342-4664-95b9-8fc157e0f590")
 			(effects
 				(font
@@ -100,7 +436,7 @@
 			)
 		)
 		(pin "OUT1" output
-			(at 114.3 55.88 0)
+			(at 132.08 68.58 0)
 			(uuid "c7592048-088c-455d-821e-b0ffe5d1d8db")
 			(effects
 				(font
@@ -110,7 +446,7 @@
 			)
 		)
 		(pin "OUT2" output
-			(at 114.3 58.42 0)
+			(at 132.08 71.12 0)
 			(uuid "1be24b11-fef3-42c3-bde9-3c93f7d1845d")
 			(effects
 				(font
@@ -120,7 +456,7 @@
 			)
 		)
 		(pin "OUT3" output
-			(at 114.3 66.04 0)
+			(at 132.08 78.74 0)
 			(uuid "a364f99e-1a55-4fbf-9ef8-1e30ec89df2b")
 			(effects
 				(font
@@ -130,7 +466,7 @@
 			)
 		)
 		(pin "OUT4" output
-			(at 114.3 68.58 0)
+			(at 132.08 81.28 0)
 			(uuid "2de4f49e-4d96-40b6-b946-f818171c140d")
 			(effects
 				(font
@@ -140,7 +476,7 @@
 			)
 		)
 		(pin "SENSE_A" output
-			(at 99.06 76.2 180)
+			(at 116.84 88.9 180)
 			(uuid "1c9ad747-0cd7-444b-ae1e-b0e00655481e")
 			(effects
 				(font
@@ -150,7 +486,7 @@
 			)
 		)
 		(pin "SENSE_B" output
-			(at 99.06 78.74 180)
+			(at 116.84 91.44 180)
 			(uuid "ba9d61ee-330b-43cb-9b83-8d018cb3a1c4")
 			(effects
 				(font
@@ -172,14 +508,14 @@
 			)
 			(project "Modular_Doseogwan"
 				(path "/12b89275-ba96-4742-9209-cca9e7e75e0f/e19414c2-b9c8-48fb-913d-fdfee3560ed7"
-					(page "14")
+					(page "16")
 				)
 			)
 		)
 	)
 	(sheet
-		(at 190.5 78.74)
-		(size 12.7 5.08)
+		(at 137.16 101.6)
+		(size 17.78 22.86)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -190,11 +526,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "d8efb64c-4c81-4e13-ae0c-f5772be47b38")
 		(property "Sheetname" "A4988"
-			(at 190.5 78.0284 0)
+			(at 137.16 100.8884 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -203,12 +541,134 @@
 			)
 		)
 		(property "Sheetfile" "A4988.kicad_sch"
-			(at 190.5 84.4046 0)
+			(at 137.16 125.0446 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "DIR" input
+			(at 137.16 104.14 180)
+			(uuid "d466f29d-a03c-4fce-b12b-a9bc68e7ee0e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ENABLE" input
+			(at 137.16 106.68 180)
+			(uuid "4d3c4932-f018-482a-a73a-69abf93a35c9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MS1" input
+			(at 137.16 109.22 180)
+			(uuid "f0b19117-0cd7-4e41-ba49-b8b93cb3cb20")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MS2" input
+			(at 137.16 111.76 180)
+			(uuid "6856b472-f987-4f5c-80bc-9da03fe2c952")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MS3" input
+			(at 137.16 114.3 180)
+			(uuid "025391f0-9fe3-41fa-b7fe-2c6cb8e4ac24")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "OUT1A" output
+			(at 154.94 104.14 0)
+			(uuid "5ae49341-a0e1-4505-bf39-d6a0e276866c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "OUT1B" output
+			(at 154.94 106.68 0)
+			(uuid "7830d8b1-95be-4b0a-b305-a2e7fab011d9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "OUT2A" output
+			(at 154.94 109.22 0)
+			(uuid "a42c9eda-eae7-42e0-a855-e9c029e8f8c6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "OUT2B" output
+			(at 154.94 111.76 0)
+			(uuid "03c09979-7f10-445b-b0ff-8107856720fd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RESET" input
+			(at 137.16 116.84 180)
+			(uuid "fceaf031-30f0-4343-810a-1c8bcdedec11")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SLEEP" input
+			(at 137.16 119.38 180)
+			(uuid "aba221a6-8ec1-421a-a296-50b93d47cc51")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "STEP" input
+			(at 137.16 121.92 180)
+			(uuid "3f817a65-cc94-41b2-9c69-f8f8b7804492")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
@@ -224,7 +684,7 @@
 			)
 			(project "Modular_Doseogwan"
 				(path "/12b89275-ba96-4742-9209-cca9e7e75e0f/e19414c2-b9c8-48fb-913d-fdfee3560ed7"
-					(page "13")
+					(page "15")
 				)
 			)
 		)

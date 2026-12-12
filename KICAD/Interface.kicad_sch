@@ -1,7 +1,7 @@
 (kicad_sch
-	(version 20250114)
+	(version 20260306)
 	(generator "eeschema")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(uuid "858f0cf2-d018-4ac7-87a7-a73649fabfa9")
 	(paper "A4")
 	(lib_symbols
@@ -15,8 +15,12 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "R"
 				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -25,6 +29,8 @@
 			)
 			(property "Value" "R"
 				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -33,47 +39,57 @@
 			)
 			(property "Footprint" ""
 				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
-			(property "Datasheet" "~"
+			(property "Datasheet" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" "Resistor"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_keywords" "R res resistor"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_fp_filters" "R_*"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "R_0_1"
@@ -93,7 +109,7 @@
 				(pin passive line
 					(at 0 3.81 270)
 					(length 1.27)
-					(name "~"
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -111,7 +127,7 @@
 				(pin passive line
 					(at 0 -3.81 90)
 					(length 1.27)
-					(name "~"
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -130,7 +146,7 @@
 			(embedded_fonts no)
 		)
 		(symbol "power:+5V"
-			(power)
+			(power global)
 			(pin_numbers
 				(hide yes)
 			)
@@ -141,17 +157,23 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "#PWR"
 				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Value" "+5V"
 				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -160,38 +182,46 @@
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Datasheet" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" "Power symbol creates a global label with name \"+5V\""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_keywords" "global power"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "+5V_0_1"
@@ -236,7 +266,7 @@
 				(pin power_in line
 					(at 0 0 90)
 					(length 0)
-					(name "~"
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -471,14 +501,18 @@
 		(lib_id "Device:R")
 		(at 53.34 78.74 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5b87b585-e5a5-4314-8395-bec14aa6a0ae")
 		(property "Reference" "R?"
 			(at 55.88 77.4699 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -488,6 +522,8 @@
 		)
 		(property "Value" "10K"
 			(at 55.88 80.0099 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -497,29 +533,35 @@
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 51.562 78.74 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 53.34 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "Resistor"
 			(at 53.34 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -529,7 +571,7 @@
 			(uuid "07c0e415-c7d6-4ed8-9cab-9038f0c36cf2")
 		)
 		(instances
-			(project ""
+			(project "Modular_Doseogwan"
 				(path "/12b89275-ba96-4742-9209-cca9e7e75e0f/b436a23f-c2e9-4517-8963-7e14d1469b8f"
 					(reference "R?")
 					(unit 1)
@@ -547,23 +589,29 @@
 		(lib_id "power:+5V")
 		(at 53.34 73.66 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "757c92f5-6dc9-445e-a728-b73e60695031")
 		(property "Reference" "#PWR?"
 			(at 53.34 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Value" "+5V"
 			(at 53.34 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -572,36 +620,42 @@
 		)
 		(property "Footprint" ""
 			(at 53.34 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 53.34 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 53.34 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
 			(uuid "c12a6c92-e3be-4979-b98f-af2dbaddbc65")
 		)
 		(instances
-			(project ""
+			(project "Modular_Doseogwan"
 				(path "/12b89275-ba96-4742-9209-cca9e7e75e0f/b436a23f-c2e9-4517-8963-7e14d1469b8f"
 					(reference "#PWR?")
 					(unit 1)
@@ -628,11 +682,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "4735312e-a0c4-4521-94c7-737ff9672443")
 		(property "Sheetname" "MAX485_DERE0"
 			(at 55.88 83.1084 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -642,6 +698,8 @@
 		)
 		(property "Sheetfile" "MAX485_DERE.kicad_sch"
 			(at 55.88 97.1046 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -722,7 +780,453 @@
 			)
 			(project "Modular_Doseogwan"
 				(path "/12b89275-ba96-4742-9209-cca9e7e75e0f/b436a23f-c2e9-4517-8963-7e14d1469b8f"
-					(page "18")
+					(page "21")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 127 114.3)
+		(size 25.4 76.2)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "96ef1496-88bc-4ff7-8125-53781165f8d4")
+		(property "Sheetname" "ICN6211"
+			(at 127 113.5884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ICN6211.kicad_sch"
+			(at 127 191.0246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DSI_D0_P" input
+			(at 127 119.38 180)
+			(uuid "d88938b8-500d-46db-9b21-c29a67f702a7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DSI_D0_N" input
+			(at 127 121.92 180)
+			(uuid "4959320b-4d08-496e-be2a-f7c033336acb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DSI_D1_P" input
+			(at 127 124.46 180)
+			(uuid "e9d4c89d-031e-4f7d-bee7-3d2004efd66c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DSI_D1_N" input
+			(at 127 127 180)
+			(uuid "ef1f4879-e3e2-4ee8-b82c-47dd035f11cb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DSI_D2_P" input
+			(at 127 129.54 180)
+			(uuid "7132639d-7620-44c1-8728-19c7be511a4d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DSI_D2_N" input
+			(at 127 132.08 180)
+			(uuid "4c9705fd-1df8-4112-96e0-2365d7d59c53")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DSI_D3_P" input
+			(at 127 134.62 180)
+			(uuid "28e6a687-7b07-4cf1-9b80-54452a9761fe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DSI_D3_N" input
+			(at 127 137.16 180)
+			(uuid "b8f6b621-223b-462d-a8ac-5c28be7139fd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DSI_CLK_P" input
+			(at 127 139.7 180)
+			(uuid "1e5f895d-3b37-4f7a-bc5c-7eea6a155263")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DSI_CLK_N" input
+			(at 127 142.24 180)
+			(uuid "911f00e1-3112-4ea9-9d3d-e17c27707c32")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C_SCL" input
+			(at 127 147.32 180)
+			(uuid "14dc6488-52c1-4bff-9966-90bd704de332")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C_SDA" bidirectional
+			(at 127 149.86 180)
+			(uuid "97a40d5e-993d-4c83-8d18-7f31edb84dc4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PCLK" output
+			(at 152.4 119.38 0)
+			(uuid "bfcb7c5f-8ed9-4b0f-a403-e5b24226b723")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HSYNC" output
+			(at 152.4 121.92 0)
+			(uuid "88a7d5ac-77ce-4123-b32f-0352bec96a7e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VSYNC" output
+			(at 152.4 124.46 0)
+			(uuid "932a80d7-c512-40dc-8d6f-ae0f5e294e08")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DE" output
+			(at 152.4 127 0)
+			(uuid "0dcb3a23-2da7-4d97-b886-bfc7025d9f76")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DATA0" output
+			(at 152.4 129.54 0)
+			(uuid "cb4ca8ec-5103-4b9b-80c4-bcf040f7ce52")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DATA1" output
+			(at 152.4 132.08 0)
+			(uuid "b55c47f4-6b59-43db-902d-ae4d2dbb48dc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DATA2" output
+			(at 152.4 134.62 0)
+			(uuid "686fdafe-1e6b-49e2-82b0-77115b6659d6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DATA3" output
+			(at 152.4 137.16 0)
+			(uuid "8ffb4c68-63ce-4874-b579-d4a531221524")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DATA4" output
+			(at 152.4 139.7 0)
+			(uuid "41a87cd0-5aee-4103-bf77-20d8a1d3053e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DATA5" output
+			(at 152.4 142.24 0)
+			(uuid "196107b5-f2ec-4e36-bce5-3af394633373")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DATA6" output
+			(at 152.4 144.78 0)
+			(uuid "47bb13ef-9452-4dc8-8a0d-27caadcd998c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DATA7" output
+			(at 152.4 147.32 0)
+			(uuid "f01d9156-2920-4289-b843-c58114f857cd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DATA8" output
+			(at 152.4 149.86 0)
+			(uuid "4e3aa460-1b0c-47e6-b7a8-c135dc0e6044")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DATA9" output
+			(at 152.4 152.4 0)
+			(uuid "cf5572c6-67ed-4918-8e2f-fa76a9c49d11")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DATA10" output
+			(at 152.4 154.94 0)
+			(uuid "9b3fdff1-267b-4625-943c-3a950dd0219a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DATA11" output
+			(at 152.4 157.48 0)
+			(uuid "33f36cc2-3ed9-48a0-97ab-e95986ec0bd1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DATA12" output
+			(at 152.4 160.02 0)
+			(uuid "bb75c1a2-2408-4697-8696-de754903132f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DATA13" output
+			(at 152.4 162.56 0)
+			(uuid "7d3b2f37-f62a-4eef-bf07-b165a3ac834e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DATA14" output
+			(at 152.4 165.1 0)
+			(uuid "a42bbbcf-8061-459f-9d49-e25705c5f9f8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DATA15" output
+			(at 152.4 167.64 0)
+			(uuid "a59290b1-61b3-44e4-8fd7-5b2a5f7d0a96")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DATA16" output
+			(at 152.4 170.18 0)
+			(uuid "06e3e5b1-4a3e-441e-82dc-c8e3d6cdd2eb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DATA17" output
+			(at 152.4 172.72 0)
+			(uuid "e257a137-5ba4-42da-9ad2-9490930ad098")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DATA18" output
+			(at 152.4 175.26 0)
+			(uuid "dea71c63-dcf8-4096-86f5-bc38602b5c48")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DATA19" output
+			(at 152.4 177.8 0)
+			(uuid "d66b1177-5a21-4d32-bda4-bf08a77657bd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DATA20" output
+			(at 152.4 180.34 0)
+			(uuid "d577fa7c-9c3d-4c6a-9b8e-16dd40f8f3eb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DATA21" output
+			(at 152.4 182.88 0)
+			(uuid "fde0a8f6-7f21-4911-9d4a-d880a0afcfb9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DATA22" output
+			(at 152.4 185.42 0)
+			(uuid "4f22d418-ca07-48e2-9cbb-4a47a2f3511b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DATA23" output
+			(at 152.4 187.96 0)
+			(uuid "27b4931e-a3a1-4551-ace6-0c24b070dc08")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Modular_Doseogwan"
+				(path "/12b89275-ba96-4742-9209-cca9e7e75e0f/b436a23f-c2e9-4517-8963-7e14d1469b8f"
+					(page "45")
 				)
 			)
 		)
@@ -740,11 +1244,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "978e28f7-796c-4e6a-8c7f-5b2c82570c6a")
 		(property "Sheetname" "MAX485_DERE1"
 			(at 55.88 103.4284 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -754,6 +1260,8 @@
 		)
 		(property "Sheetfile" "MAX485_DERE.kicad_sch"
 			(at 55.88 117.4246 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -834,7 +1342,7 @@
 			)
 			(project "Modular_Doseogwan"
 				(path "/12b89275-ba96-4742-9209-cca9e7e75e0f/b436a23f-c2e9-4517-8963-7e14d1469b8f"
-					(page "19")
+					(page "22")
 				)
 			)
 		)
@@ -852,11 +1360,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "b2e4cdcf-beab-46d3-b46d-729194af8921")
 		(property "Sheetname" "VS1003B"
 			(at 200.66 78.0284 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -866,6 +1376,8 @@
 		)
 		(property "Sheetfile" "VS1003B.kicad_sch"
 			(at 200.66 99.6446 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -976,7 +1488,7 @@
 		(instances
 			(project "Modular_Doseogwan"
 				(path "/12b89275-ba96-4742-9209-cca9e7e75e0f/b436a23f-c2e9-4517-8963-7e14d1469b8f"
-					(page "20")
+					(page "23")
 				)
 			)
 		)
@@ -994,11 +1506,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "bf1333d8-54cd-478f-ae86-d93cd3c442c1")
 		(property "Sheetname" "MAX485_DE"
 			(at 55.88 50.0884 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1008,6 +1522,8 @@
 		)
 		(property "Sheetfile" "MAX485.kicad_sch"
 			(at 55.88 61.5446 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1078,7 +1594,7 @@
 			)
 			(project "Modular_Doseogwan"
 				(path "/12b89275-ba96-4742-9209-cca9e7e75e0f/b436a23f-c2e9-4517-8963-7e14d1469b8f"
-					(page "17")
+					(page "20")
 				)
 			)
 		)
@@ -1096,11 +1612,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "c6626d95-7b22-411c-94c9-274d2ced3673")
 		(property "Sheetname" "AD9834"
 			(at 127 75.4884 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1110,6 +1628,8 @@
 		)
 		(property "Sheetfile" "AD9834.kicad_sch"
 			(at 127 104.7246 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1240,7 +1760,7 @@
 			)
 			(project "Modular_Doseogwan"
 				(path "/12b89275-ba96-4742-9209-cca9e7e75e0f/b436a23f-c2e9-4517-8963-7e14d1469b8f"
-					(page "15")
+					(page "18")
 				)
 			)
 		)
@@ -1258,11 +1778,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "e375457e-cbd6-47fc-b124-d70be7e6f0fe")
 		(property "Sheetname" "FT232RL"
 			(at 127 24.6884 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1272,6 +1794,8 @@
 		)
 		(property "Sheetfile" "FT232RL.kicad_sch"
 			(at 127 33.6046 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1332,7 +1856,7 @@
 			)
 			(project "Modular_Doseogwan"
 				(path "/12b89275-ba96-4742-9209-cca9e7e75e0f/b436a23f-c2e9-4517-8963-7e14d1469b8f"
-					(page "16")
+					(page "19")
 				)
 			)
 		)

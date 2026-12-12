@@ -1,0 +1,126 @@
+(footprint "L_eL3_EMC4020S"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "eL3 Coil EMC4020S SMD metal molding power inductor, 4.3x4.0x2.0mm, land pattern F=2.5 G=2.1 H=5.2 per datasheet ver.2015.04, https://www.devicemart.co.kr/goods/view?no=1153624")
+	(tags "inductor power metal EMC4020S eL3")
+	(property "Reference" "REF**"
+		(at 0 -3.2 0)
+		(layer "F.SilkS")
+		(uuid "9da06704-b4b6-4fcf-a723-39f20931b4fb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "L_eL3_EMC4020S"
+		(at 0 3.2 0)
+		(layer "F.Fab")
+		(uuid "272eb3c3-bf8a-450e-9f75-81d86a99b0f5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f7bfa1bf-c11c-4395-97c8-578fdf3a0082")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9369184b-4673-46c1-a0c0-5a27d7a2aebd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -2.15 -2)
+		(end 2.15 2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "98d12fd3-0b93-414a-9e75-6739f5cd7cba")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "1c4c2751-8918-4632-aa53-163bb4222949")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_line
+		(start -2.26 -2.11)
+		(end 2.26 -2.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7526ec24-6ae8-48b5-8ce5-5d0abb546031")
+	)
+	(fp_line
+		(start -2.26 2.11)
+		(end 2.26 2.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f3d08219-16eb-46af-9f67-bb43b672f1c2")
+	)
+	(fp_rect
+		(start -2.85 -2.25)
+		(end 2.85 2.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "2f1f121e-31c9-4a47-b539-178e1f248915")
+	)
+	(pad "1" smd roundrect
+		(at -1.825 0)
+		(size 1.55 2.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "73a89d24-c26e-40c7-b6c9-7484ca929efa")
+	)
+	(pad "2" smd roundrect
+		(at 1.825 0)
+		(size 1.55 2.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "5655bb66-3294-4ed7-b22d-b50810a6990e")
+	)
+	(embedded_fonts no)
+)

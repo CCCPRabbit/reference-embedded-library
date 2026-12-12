@@ -1,7 +1,7 @@
 (kicad_sch
-	(version 20250114)
+	(version 20260306)
 	(generator "eeschema")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(uuid "349e4123-9f5e-4c99-a905-a0f022f55c33")
 	(paper "A4")
 	(title_block
@@ -33,11 +33,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "b0a21dd2-c18b-4374-a21f-d893587c6116")
 		(property "Sheetname" "nRF54L15"
 			(at 86.36 95.8084 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -47,6 +49,8 @@
 		)
 		(property "Sheetfile" "nRF54L15.kicad_sch"
 			(at 86.36 102.1846 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -57,7 +61,7 @@
 		(instances
 			(project "Modular_Doseogwan"
 				(path "/12b89275-ba96-4742-9209-cca9e7e75e0f/d9b72ee3-6809-414c-b10c-0709963f3972"
-					(page "29")
+					(page "38")
 				)
 			)
 		)
@@ -75,11 +79,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "d01b425d-c0c8-4f27-8e62-dafde41658e3")
 		(property "Sheetname" "2450AT18B0100001"
 			(at 53.34 24.6884 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -89,6 +95,8 @@
 		)
 		(property "Sheetfile" "2450AT18B0100001.kicad_sch"
 			(at 53.34 31.0646 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -119,7 +127,7 @@
 			)
 			(project "Modular_Doseogwan"
 				(path "/12b89275-ba96-4742-9209-cca9e7e75e0f/d9b72ee3-6809-414c-b10c-0709963f3972"
-					(page "27")
+					(page "36")
 				)
 			)
 		)
@@ -137,11 +145,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "e23c4b92-0a39-44c9-aab8-dcfe1993be27")
 		(property "Sheetname" "nRF24L01P"
 			(at 20.32 19.6084 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -151,6 +161,8 @@
 		)
 		(property "Sheetfile" "nRF24L01P.kicad_sch"
 			(at 20.32 38.6846 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -241,7 +253,7 @@
 			)
 			(project "Modular_Doseogwan"
 				(path "/12b89275-ba96-4742-9209-cca9e7e75e0f/d9b72ee3-6809-414c-b10c-0709963f3972"
-					(page "28")
+					(page "37")
 				)
 			)
 		)
@@ -259,11 +271,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "ea7f8395-2e75-4485-882a-59b85e109964")
 		(property "Sheetname" "2450AT18A0100001"
 			(at 53.34 34.8484 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -273,6 +287,8 @@
 		)
 		(property "Sheetfile" "2450AT18A0100001.kicad_sch"
 			(at 53.34 41.2246 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -303,7 +319,7 @@
 			)
 			(project "Modular_Doseogwan"
 				(path "/12b89275-ba96-4742-9209-cca9e7e75e0f/d9b72ee3-6809-414c-b10c-0709963f3972"
-					(page "26")
+					(page "35")
 				)
 			)
 		)
