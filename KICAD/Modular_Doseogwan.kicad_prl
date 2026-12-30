@@ -119,14 +119,7 @@
     "files": []
   },
   "schematic": {
-    "hierarchy_collapsed": [
-      "/cacd9ef4-0cf0-49d4-90d1-1af83d581471/",
-      "/e19414c2-b9c8-48fb-913d-fdfee3560ed7/",
-      "/e90670f6-7460-438a-9b42-96885c084fa7/",
-      "/5d274005-2b7b-4dfc-a2aa-fc2e1b43e1a1/",
-      "/d9b72ee3-6809-414c-b10c-0709963f3972/",
-      "/7b57c28a-cffe-40a5-813b-c9a1e9a48f68/"
-    ],
+    "hierarchy_collapsed": [],
     "selection_filter": {
       "graphics": true,
       "images": true,

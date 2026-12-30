@@ -556,7 +556,7 @@
     "annotate_start_num": 0,
     "annotation": {
       "method": 0,
-      "sort_order": 0
+      "sort_order": 1
     },
     "bom_export_filename": "${PROJECTNAME}.csv",
     "bom_fmt_presets": [],
@@ -686,7 +686,7 @@
         "uuid": "12b89275-ba96-4742-9209-cca9e7e75e0f"
       }
     ],
-    "used_designators": "#PWR1-9,#PWR28-36,#PWR51-52,#PWR83-86,C1-8,C10-11,C29-30,D1,J1,J3,L1-2,R1-10,R41-46,U1-4,Y1-2",
+    "used_designators": "#PWR1-365,AE1-2,C1-197,D1-14,FB1-2,J1-9,JP1-6,L1-17,Q1,R1-212,RV1,SW1-2,U1-38,Y1-7",
     "variants": []
   },
   "sheets": [
@@ -881,6 +881,10 @@
     [
       "cdf537a2-d8dc-4eca-a689-524e3961b4dd",
       "MCP3204"
+    ],
+    [
+      "802320f5-6b79-40e1-a5b9-a002a1624269",
+      "VL53L4CD"
     ]
   ],
   "text_variables": {},

@@ -62,6 +62,92 @@
 		)
 	)
 	(sheet
+		(at 142.24 55.88)
+		(size 15.24 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "802320f5-6b79-40e1-a5b9-a002a1624269")
+		(property "Sheetname" "VL53L4CD"
+			(at 142.24 55.1684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "VL53L4CD.kicad_sch"
+			(at 142.24 69.1046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "SDA" bidirectional
+			(at 157.48 58.42 0)
+			(uuid "abfa44c2-eae0-4e37-a15c-07573b081e08")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SCL" input
+			(at 157.48 60.96 0)
+			(uuid "e60dfd4d-e1f3-431f-86a7-deba8150d5a4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "XSHUT" input
+			(at 157.48 63.5 0)
+			(uuid "4cfdfe6b-dfa2-4086-bad8-d0689cb17c2c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GPIO1" output
+			(at 157.48 66.04 0)
+			(uuid "de636605-2e12-4be9-aa93-ec73bab0d02e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Modular_Doseogwan"
+				(path "/12b89275-ba96-4742-9209-cca9e7e75e0f/7b57c28a-cffe-40a5-813b-c9a1e9a48f68"
+					(page "49")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 96.52 55.88)
 		(size 15.24 30.48)
 		(exclude_from_sim no)
